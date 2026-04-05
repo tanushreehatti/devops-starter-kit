@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h1>DevOps Starter Kit 🚀</h1>
+  <button onclick="test()">Click Me</button>
+  <p id="output"></p>
+
+  <script>
+    async function test() {
+      let res = await fetch('/api');
+      let data = await res.text();
+      document.getElementById("output").innerText = data;
+    }
+  </script>
+</body>
+</html>
